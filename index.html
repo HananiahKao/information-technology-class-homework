@@ -2,131 +2,111 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>高睦郇</title>
+<link rel="icon" href="https://www.gstatic.com/images/branding/productlogos/sites_2026/v3/ico/sites_2026_64dp.ico">
+<link href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic&display=swap" rel="stylesheet">
 <style>
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff;
-    --fg: #1a1a1a;
-    --muted: #5a5a5a;
-    --accent: #3b6ea5;
-    --card-bg: #f6f7f9;
-    --border: #e1e4e8;
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: #ffffff;
+    color: rgba(33,33,33,1);
+    font-family: Lato, sans-serif;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #14161a;
-      --fg: #eceef1;
-      --muted: #a3a9b1;
-      --accent: #7fb0e0;
-      --card-bg: #1d2024;
-      --border: #2b2f35;
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 5px;
+  }
+  @media only screen and (min-width: 768px) {
+    .container {
+      padding: 0 48px;
     }
   }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-    line-height: 1.6;
-  }
-  header {
-    padding: 2.5rem 1rem 1.5rem;
-    text-align: center;
-  }
-  header h1 {
-    margin: 0;
-    font-size: 2rem;
-  }
-  main {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 0 1rem 3rem;
-  }
   section {
-    margin-bottom: 2.5rem;
-  }
-  .intro {
+    padding: 0;
     text-align: center;
   }
-  .intro img {
-    max-width: 100%;
-    border-radius: 12px;
-    margin-top: 1rem;
+  @media only screen and (min-width: 768px) {
+    section {
+      padding: 1.5rem 0;
+    }
+  }
+  h1 {
+    color: rgba(34,110,147,1);
+    font-family: Lato, sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    margin: 30px 0 0;
+    font-size: 24pt;
+  }
+  @media only screen and (min-width: 480px) and (max-width: 767px) {
+    h1 { font-size: 29pt; }
+  }
+  @media only screen and (min-width: 768px) {
+    h1 { font-size: 34pt; }
   }
   h2 {
-    font-size: 1.4rem;
-    border-bottom: 2px solid var(--accent);
-    padding-bottom: 0.4rem;
+    color: rgba(34,110,147,1);
+    font-family: Lato, sans-serif;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 20px 0 0;
+    font-size: 15pt;
   }
-  .card {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem;
-    margin-top: 1rem;
+  @media only screen and (min-width: 480px) and (max-width: 767px) {
+    h2 { font-size: 17pt; }
   }
-  .card img {
-    max-width: 100%;
-    border-radius: 8px;
+  @media only screen and (min-width: 768px) {
+    h2 { font-size: 19pt; }
+  }
+  p {
+    color: rgba(33,33,33,1);
+    font-family: Lato, sans-serif;
+    font-weight: 400;
+    font-size: 11pt;
+    line-height: 1.6667;
+    margin: 12px 0 0;
+  }
+  img {
     display: block;
-    margin: 0 auto 1rem;
+    width: 100%;
+    height: auto;
+    margin-top: 16px;
   }
-  .card h3 {
-    margin: 0 0 0.5rem;
-  }
-  .card a {
-    color: var(--accent);
-    text-decoration: none;
-    font-weight: 600;
-  }
-  .card a:hover {
+  a {
+    color: rgba(0,101,128,1);
     text-decoration: underline;
   }
-  .contact {
-    text-align: center;
-    color: var(--muted);
+  a:hover, a:active {
+    color: rgba(0,122,147,1);
   }
-  .contact a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 0.85rem;
-    padding: 2rem 1rem;
+  a:visited {
+    color: rgba(0,101,128,1);
   }
 </style>
 </head>
 <body>
-<header>
-  <h1>高睦郇</h1>
-</header>
-<main>
-  <section class="intro">
-    <p>大家好，我是高睦郇。</p>
-    <img src="images/intro.jpg" alt="高睦郇">
+<div class="container">
+
+  <section>
+    <h1>大家好，我是高睦郇。</h1>
+    <img src="images/intro.jpg" alt="">
   </section>
 
   <section>
     <h2>精選作品</h2>
-    <div class="card">
-      <img src="images/works.png" alt="精選作品">
-      <h3>Daily Manna Email</h3>
-      <p><a href="https://daily-manna-email-test.onrender.com" target="_blank" rel="noopener">網站鏈接</a></p>
-    </div>
+    <img src="images/works.png" alt="">
+    <h2>Daily Manna Email</h2>
+    <p><a href="https://daily-manna-email-test.onrender.com" target="_blank" rel="noopener">網站鏈接:https://daily-manna-email-test.onrender.com</a></p>
   </section>
 
-  <section class="contact">
-    <h2>聯絡方式</h2>
-    <p><a href="mailto:11530215@tschool.tp.edu.tw">11530215@tschool.tp.edu.tw</a></p>
+  <section>
+    <h2>聯絡方式：11530215@tschool.tp.edu.tw</h2>
   </section>
-</main>
-<footer>
-  <p>由 <a href="https://sites.google.com/tschool.tp.edu.tw/hananiah-personal/" target="_blank" rel="noopener">Google Sites</a> 原站轉製</p>
-</footer>
+
+</div>
 </body>
 </html>
