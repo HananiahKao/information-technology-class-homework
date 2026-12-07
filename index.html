@@ -76,6 +76,28 @@
     height: auto;
     margin-top: 16px;
   }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .row .col-text,
+  .row .col-image {
+    width: 100%;
+  }
+  @media only screen and (min-width: 768px) {
+    .row .col-text {
+      width: 41.6666666667%;
+      padding-right: 24px;
+    }
+    .row .col-image {
+      width: 58.3333333333%;
+    }
+    .row .col-image img {
+      margin-top: 0;
+    }
+  }
   a {
     color: rgba(0,101,128,1);
     text-decoration: underline;
@@ -91,9 +113,13 @@
 <body>
 <div class="container">
 
-  <section>
-    <h1>大家好，我是高睦郇。</h1>
-    <img src="images/intro.jpg" alt="">
+  <section class="row">
+    <div class="col-text">
+      <h1>大家好，我是高睦郇。</h1>
+    </div>
+    <div class="col-image">
+      <img src="images/intro.jpg" alt="">
+    </div>
   </section>
 
   <section>
